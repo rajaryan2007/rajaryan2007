@@ -12,4 +12,9 @@
 - **Open Source:** Active contributor at [Blender](https://projects.blender.org/rajaryan-2) and [Mesa / Freedesktop](https://gitlab.freedesktop.org/rajaryan1492007)
 - **Tech:** C++, Python, JavaScript/TypeScript, CMake, Vulkan, OpenGL, Docker
 
-buymeacoffee.com/rajaryan14b
+<p align="center">
+  <a href="https://www.buymeacoffee.com/rajaryan14b" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
+         alt="Buy Me a Coffee"
+         height="50" />
+  </a>
